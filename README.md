@@ -1,4 +1,4 @@
-# PowerUp
+# Keep The Power Up
 
 A Unity strategy/management game where you connect power generators to houses using cables, balancing limited resources against citizen happiness.
 
