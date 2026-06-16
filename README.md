@@ -29,4 +29,4 @@ This repo contains **source code only** for portfolio purposes. Art assets, audi
 
 ## Author
 
-Ogulcan Ismik
+Oğulcan Ismık
